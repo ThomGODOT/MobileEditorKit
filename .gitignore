@@ -1,0 +1,10 @@
+godot-cpp/
+*.o
+*.os
+*.obj
+*.a
+*.lib
+*.pdb
+*.exp
+.sconsign.dblite
+.godot/

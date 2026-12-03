@@ -1,0 +1,8 @@
+[configuration]
+entry_symbol = "mobile_editor_kit_init"
+compatibility_minimum = "4.7"
+
+[libraries]
+android.editor.arm64 = "res://addons/mobile_editor_kit/bin/libmobile_editor_kit.android.editor.arm64.so"
+linux.editor.x86_64 = "res://addons/mobile_editor_kit/bin/libmobile_editor_kit.linux.editor.x86_64.so"
+windows.editor.x86_64 = "res://addons/mobile_editor_kit/bin/libmobile_editor_kit.windows.editor.x86_64.dll"
